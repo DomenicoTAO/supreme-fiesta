@@ -626,8 +626,6 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1nnZPQcNxDSmi_sX_y3DFvRpUm247nyxC",
             "https://drive.google.com/thumbnail?sz=w600&id=1YZSUl6Ld_v3lDxV2vRSp9C7jQD0BVjw0",
             "https://drive.google.com/thumbnail?sz=w600&id=1YZSUl6Ld_v3lDxV2vRSp9C7jQD0BVjw0",
-            "https://drive.google.com/thumbnail?sz=w600&id=1owzbbO9Rsr6lMlHCuFglVMLmvmQtM6Su",
-            "https://drive.google.com/thumbnail?sz=w600&id=1owzbbO9Rsr6lMlHCuFglVMLmvmQtM6Su",
             "https://drive.google.com/thumbnail?sz=w600&id=1jvME6IO6gUOkJI6pz7zxC03-dXHLFxWD",
             "https://drive.google.com/thumbnail?sz=w600&id=1jvME6IO6gUOkJI6pz7zxC03-dXHLFxWD",
             "https://drive.google.com/thumbnail?sz=w600&id=1ikO1rlUnhc6HQIlIjXAnI45Mqmn9UgbH",
@@ -648,7 +646,9 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1U291v_fdDwcSYuZuGiy5PpcOkcUpmzuL",
             "https://drive.google.com/thumbnail?sz=w600&id=1U291v_fdDwcSYuZuGiy5PpcOkcUpmzuL",
             "https://drive.google.com/thumbnail?sz=w600&id=1U291v_fdDwcSYuZuGiy5PpcOkcUpmzuL",
-            "https://drive.google.com/thumbnail?sz=w600&id=1k_heII0LaW1rt0Qe--h-_2kxpDcf0V6u"
+            "https://drive.google.com/thumbnail?sz=w600&id=1k_heII0LaW1rt0Qe--h-_2kxpDcf0V6u",
+            "https://drive.google.com/thumbnail?sz=w600&id=1owzbbO9Rsr6lMlHCuFglVMLmvmQtM6Su",
+            "https://drive.google.com/thumbnail?sz=w600&id=1owzbbO9Rsr6lMlHCuFglVMLmvmQtM6Su"
         ],
         "imgs": [
             "ST1-01R.jpg",
@@ -658,8 +658,6 @@
             "ST1-04R.jpg",
             "ST1-07R.jpg",
             "ST1-07R.jpg",
-            "P1-08.jpg",
-            "P1-08.jpg",
             "1-02R.jpg",
             "1-02R.jpg",
             "1-03C.jpg",
@@ -680,8 +678,12 @@
             "1-09R.jpg",
             "1-09R.jpg",
             "1-09R.jpg",
-            "P2-04.jpg"
-        ]
+            "P2-04.jpg",
+            "P1-08.jpg",
+            "P1-08.jpg"
+        ],
+        "archetipo": "Giallo Bifrost",
+        "data": "2026-12-15"
     },
     "Ammazzasecchi Fabri": {
         "color": "MARRONE",
