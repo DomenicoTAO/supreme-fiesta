@@ -1,5 +1,7 @@
 from fastapi import FastAPI, Response, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from datetime import datetime, timezone
 import json
 import os
 from typing import List, Dict
@@ -16,6 +18,18 @@ REPO_NAME = "DomenicoTAO/supreme-fiesta"
 DATA_FILE = "data.json"
 
 app = FastAPI()
+
+# Permette al deckbuilder web (GitHub Pages) di chiamare il server dal browser.
+# L'app Kodular non è un browser e non ne è toccata.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["https://domenicotao.github.io"],
+    allow_methods=["GET", "POST", "PUT", "DELETE"],
+    allow_headers=["Content-Type"],
+)
+
+# Campi facoltativi aggiunti dal deckbuilder web (l'app Kodular non li manda)
+CAMPI_EXTRA = ["archetipo", "autore", "note"]
 
 class PrintRequest(BaseModel):
     image_urls: List[str]
@@ -117,15 +131,52 @@ async def save_list(item: Dict):
         raise HTTPException(status_code=400, detail="Il nome della lista esiste già!")
 
     # Se non esiste, procediamo al salvataggio
-    data[name] = {
+    data[name] = componi_lista(item)
+    save_data(data)
+    print(f"DEBUG: Salvataggio effettuato con successo per: {name}")
+    return {"detail": "Lista salvata con successo"}
+
+def componi_lista(item, vecchia=None):
+    # Campi di sempre (usati anche dall'app Kodular)
+    lista = {
         "color": item.get("color"),
         "vcm": item.get("vcm"),
         "urls": item.get("urls"),
         "imgs": item.get("imgs")
     }
-    save_data(data)
-    print(f"DEBUG: Salvataggio effettuato con successo per: {name}")
-    return {"detail": "Lista salvata con successo"}
+    # Campi del deckbuilder web: solo se presenti, così le liste dell'app restano uguali
+    for campo in CAMPI_EXTRA:
+        valore = item.get(campo, (vecchia or {}).get(campo))
+        if valore not in (None, ""):
+            lista[campo] = valore
+    if any(campo in item for campo in CAMPI_EXTRA):
+        lista["data"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    return lista
+
+@app.put("/update-list")
+async def update_list(item: Dict):
+    # Sovrascrive una lista esistente. Per rinominarla: "original_name" = nome vecchio, "name" = nome nuovo.
+    data = load_data()
+    name = item.get("name")
+    original = item.get("original_name") or name
+    if not name:
+        raise HTTPException(status_code=400, detail="Manca il nome della lista")
+    if original not in data:
+        raise HTTPException(status_code=404, detail="Lista non trovata")
+    if name != original and name in data:
+        raise HTTPException(status_code=400, detail="Il nome della lista esiste già!")
+
+    vecchia = data[original]
+    # Ricostruisce il dizionario mantenendo la posizione della lista
+    nuovo = {}
+    for k, v in data.items():
+        if k == original:
+            nuovo[name] = componi_lista(item, vecchia)
+        else:
+            nuovo[k] = v
+    save_data(nuovo)
+    print(f"DEBUG: Lista aggiornata: {original} -> {name}")
+    return {"detail": "Lista aggiornata con successo"}
 
 @app.get("/list-names")
 async def list_names():
