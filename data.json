@@ -776,7 +776,6 @@
             "https://drive.google.com/thumbnail?sz=w600&id=18jjtehNHMU2uWsmlTcbzK_ir3ox0Xbxs",
             "https://drive.google.com/thumbnail?sz=w600&id=18jjtehNHMU2uWsmlTcbzK_ir3ox0Xbxs",
             "https://drive.google.com/thumbnail?sz=w600&id=18jjtehNHMU2uWsmlTcbzK_ir3ox0Xbxs",
-            "https://drive.google.com/thumbnail?sz=w600&id=1Hx_hVLSyyjx7c8NH0YbNKEOrocDHNy_n",
             "https://drive.google.com/thumbnail?sz=w600&id=1ZvRuYI8cEVjI48MKES2ZP63KTull2hH_",
             "https://drive.google.com/thumbnail?sz=w600&id=1ZvRuYI8cEVjI48MKES2ZP63KTull2hH_",
             "https://drive.google.com/thumbnail?sz=w600&id=1ZvRuYI8cEVjI48MKES2ZP63KTull2hH_",
@@ -786,7 +785,8 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1XPUWRzJh8qtu-ncRWM2gqaYlhew9SPfO",
             "https://drive.google.com/thumbnail?sz=w600&id=1c2cd6LbtuFkzsWHofjyhU1kjWChfdyJR",
             "https://drive.google.com/thumbnail?sz=w600&id=1c2cd6LbtuFkzsWHofjyhU1kjWChfdyJR",
-            "https://drive.google.com/thumbnail?sz=w600&id=1c2cd6LbtuFkzsWHofjyhU1kjWChfdyJR"
+            "https://drive.google.com/thumbnail?sz=w600&id=1c2cd6LbtuFkzsWHofjyhU1kjWChfdyJR",
+            "https://drive.google.com/thumbnail?sz=w600&id=1Hx_hVLSyyjx7c8NH0YbNKEOrocDHNy_n"
         ],
         "imgs": [
             "ST2-02R.jpg",
@@ -808,7 +808,6 @@
             "ST2-10R.jpg",
             "ST2-10R.jpg",
             "ST2-10R.jpg",
-            "P1-06.jpg",
             "1-11L.jpg",
             "1-11L.jpg",
             "1-11L.jpg",
@@ -818,8 +817,11 @@
             "1-18H.jpg",
             "1-20C.jpg",
             "1-20C.jpg",
-            "1-20C.jpg"
-        ]
+            "1-20C.jpg",
+            "P1-06.jpg"
+        ],
+        "archetipo": "Verde Ping",
+        "data": "2026-12-15"
     },
     "Turbo Discard Fabry": {
         "color": "VIOLA",
