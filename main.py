@@ -10,6 +10,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import ImageReader
 import io
+from concurrent.futures import ThreadPoolExecutor
 import base64
 
 # Recupera il token in sicurezza senza scriverlo nel codice
@@ -54,14 +55,26 @@ async def generate_pdf(request: PrintRequest):
     offset_x = (page_w - grid_w) / 2
     offset_y = (page_h - grid_h) / 2
 
+    # Scarica ogni immagine diversa una sola volta, in parallelo (prima erano 30 download in fila)
+    def scarica(url):
+        for _ in range(2):
+            try:
+                r = requests.get(url, timeout=20)
+                if r.ok and r.content:
+                    return url, r.content
+            except Exception:
+                pass
+        return url, None
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        immagini = dict(ex.map(scarica, list(dict.fromkeys(request.image_urls))))
+
     for i, url in enumerate(request.image_urls):
         # Ogni 9 immagini, se non è la prima, aggiungiamo una nuova pagina
         if i > 0 and i % 9 == 0:
             c.showPage()
 
         try:
-            response = requests.get(url, timeout=5)
-            img = ImageReader(io.BytesIO(response.content))
+            img = ImageReader(io.BytesIO(immagini[url]))
 
             # Calcolo posizione all'interno della pagina corrente (modulo 9)
             pos_in_page = i % 9
