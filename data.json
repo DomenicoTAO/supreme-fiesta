@@ -207,7 +207,7 @@
     },
     "marco thokk ratatoxic": {
         "color": "VIOLA",
-        "vcm": "HEL",
+        "vcm": "VIOLA",
         "urls": [
             "https://drive.google.com/thumbnail?sz=w600&id=1oZBIAmYheL1N_LiZuWnerO6mUKEpC1yf",
             "https://drive.google.com/thumbnail?sz=w600&id=1oZBIAmYheL1N_LiZuWnerO6mUKEpC1yf",
@@ -271,7 +271,9 @@
             "P2-02.jpg",
             "P2-02.jpg",
             "P2-02.jpg"
-        ]
+        ],
+        "archetipo": "Viola Discard",
+        "data": "2026-12-15"
     },
     "Viola Dome": {
         "color": "VIOLA",
