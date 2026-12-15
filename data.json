@@ -429,10 +429,6 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1Vl-FNcPm6Ef3trbxxabAZdO4wmpyWpET",
             "https://drive.google.com/thumbnail?sz=w600&id=1hx-jBVX-MV1lpudHc18TBplB4vWXXObD",
             "https://drive.google.com/thumbnail?sz=w600&id=1hx-jBVX-MV1lpudHc18TBplB4vWXXObD",
-            "https://drive.google.com/thumbnail?sz=w600&id=1TLiJu9zh_qsgkUUw3Q4ACNwNIPmrso02",
-            "https://drive.google.com/thumbnail?sz=w600&id=1TLiJu9zh_qsgkUUw3Q4ACNwNIPmrso02",
-            "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM",
-            "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM",
             "https://drive.google.com/thumbnail?sz=w600&id=16hXv5YpEjmXCGvsOG6p-hbuFVrSBF1oS",
             "https://drive.google.com/thumbnail?sz=w600&id=16hXv5YpEjmXCGvsOG6p-hbuFVrSBF1oS",
             "https://drive.google.com/thumbnail?sz=w600&id=1pvyjArtWprcRY6VusI6ZuLY75vPC7UZo",
@@ -444,7 +440,11 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1l9BVJKDu2ZanLw_GEvikj1D0QMXHkelR",
             "https://drive.google.com/thumbnail?sz=w600&id=1BF-opirUiq5z8F0ax8_zDzgBvRs82DZC",
             "https://drive.google.com/thumbnail?sz=w600&id=11uRNwP8nV-oRJXM5c40CeVSwM1XeKlj6",
-            "https://drive.google.com/thumbnail?sz=w600&id=11uRNwP8nV-oRJXM5c40CeVSwM1XeKlj6"
+            "https://drive.google.com/thumbnail?sz=w600&id=11uRNwP8nV-oRJXM5c40CeVSwM1XeKlj6",
+            "https://drive.google.com/thumbnail?sz=w600&id=1TLiJu9zh_qsgkUUw3Q4ACNwNIPmrso02",
+            "https://drive.google.com/thumbnail?sz=w600&id=1TLiJu9zh_qsgkUUw3Q4ACNwNIPmrso02",
+            "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM",
+            "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM"
         ],
         "imgs": [
             "ST3-01R.jpg",
@@ -461,10 +461,6 @@
             "ST3-05C.jpg",
             "ST3-07H.jpg",
             "ST3-07H.jpg",
-            "P1-03.jpg",
-            "P1-03.jpg",
-            "P1-05.jpg",
-            "P1-05.jpg",
             "1-22C.jpg",
             "1-22C.jpg",
             "1-23C.jpg",
@@ -476,8 +472,14 @@
             "1-26L.jpg",
             "1-27R.jpg",
             "1-30R.jpg",
-            "1-30R.jpg"
-        ]
+            "1-30R.jpg",
+            "P1-03.jpg",
+            "P1-03.jpg",
+            "P1-05.jpg",
+            "P1-05.jpg"
+        ],
+        "archetipo": "Blu Charmont",
+        "data": "2026-12-15"
     },
     "verde-secchi-Marco": {
         "color": "VERDE",
