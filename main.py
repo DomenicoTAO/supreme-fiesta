@@ -10,6 +10,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.utils import ImageReader
 import io
+from PIL import Image as PILImage
 from concurrent.futures import ThreadPoolExecutor
 import base64
 
@@ -66,7 +67,19 @@ async def generate_pdf(request: PrintRequest):
                 pass
         return url, None
     with ThreadPoolExecutor(max_workers=8) as ex:
-        immagini = dict(ex.map(scarica, list(dict.fromkeys(request.image_urls))))
+        scaricate = dict(ex.map(scarica, list(dict.fromkeys(request.image_urls))))
+
+    # Ogni immagine diventa un JPEG compresso (le PNG grandi facevano PDF enormi) e viene riusata per le copie
+    def comprimi(dati):
+        im = PILImage.open(io.BytesIO(dati)).convert("RGB")
+        im.thumbnail((750, 1050))
+        out = io.BytesIO(); im.save(out, "JPEG", quality=88); out.seek(0)
+        return ImageReader(out)
+    immagini = {}
+    for url, dati in scaricate.items():
+        if dati:
+            try: immagini[url] = comprimi(dati)
+            except Exception: pass
 
     for i, url in enumerate(request.image_urls):
         # Ogni 9 immagini, se non è la prima, aggiungiamo una nuova pagina
@@ -74,7 +87,7 @@ async def generate_pdf(request: PrintRequest):
             c.showPage()
 
         try:
-            img = ImageReader(io.BytesIO(immagini[url]))
+            img = immagini[url]
 
             # Calcolo posizione all'interno della pagina corrente (modulo 9)
             pos_in_page = i % 9
