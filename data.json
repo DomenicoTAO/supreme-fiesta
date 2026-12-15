@@ -1177,7 +1177,7 @@
             "1r_4Z1GXc5hWwxBHFf0o1tk7YXSM_Lq3b"
         ]
     },
-    "danni ad area splash rosso ": {
+    "danni ad area splash rosso": {
         "color": "MARRONE",
         "vcm": "MARRONE",
         "urls": [
@@ -1243,7 +1243,9 @@
             "ST6-08C.jpg",
             "P3-04.jpg",
             "P3-04.jpg"
-        ]
+        ],
+        "archetipo": "Marrone Boardwipe",
+        "data": "2026-12-15"
     },
     "marrone Rosso senza valhalla c": {
         "color": "MARRONE",
