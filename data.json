@@ -1343,6 +1343,7 @@
         "color": "VIOLA",
         "vcm": "VIOLA",
         "urls": [
+            "https://drive.google.com/thumbnail?sz=w600&id=1IkkqqSOtD84e7QXG84jlD8dm-ELrGfd3",
             "https://drive.google.com/thumbnail?sz=w600&id=17mZY7jc0Pf24YEOYBPEwoRBDSt-arRpa",
             "https://drive.google.com/thumbnail?sz=w600&id=17mZY7jc0Pf24YEOYBPEwoRBDSt-arRpa",
             "https://drive.google.com/thumbnail?sz=w600&id=17mZY7jc0Pf24YEOYBPEwoRBDSt-arRpa",
@@ -1372,9 +1373,13 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1eioRamyy9WTRgMxqPR2_EMlxAKHlOA8k",
             "https://drive.google.com/thumbnail?sz=w600&id=12aT3sOgQbSycYWJfCqvKdj2suURSpjcQ",
             "https://drive.google.com/thumbnail?sz=w600&id=12aT3sOgQbSycYWJfCqvKdj2suURSpjcQ",
-            "https://drive.google.com/thumbnail?sz=w600&id=1DX_9BgHfuwcSz49FpiYrYkvcc4rn1yjt"
+            "https://drive.google.com/thumbnail?sz=w600&id=1DX_9BgHfuwcSz49FpiYrYkvcc4rn1yjt",
+            "https://drive.google.com/thumbnail?sz=w600&id=1f1a9Q2akoRqFeqHwcwu_k1Dp0uZDfh-T",
+            "https://drive.google.com/thumbnail?sz=w600&id=1ifX0BLSOjIC2Kkg2TVaVfo1TC-2otIdy",
+            "https://drive.google.com/thumbnail?sz=w600&id=1P6akKAGJnXDnmvZruroG8RKN9Sv3iUEH"
         ],
         "imgs": [
+            "1IkkqqSOtD84e7QXG84jlD8dm-ELrGfd3",
             "ST5-01C.jpg",
             "ST5-01C.jpg",
             "ST5-01C.jpg",
@@ -1404,9 +1409,12 @@
             "P2-02.jpg",
             "P3-03.jpg",
             "P3-03.jpg",
-            "P3-06.jpg"
+            "P3-06.jpg",
+            "1f1a9Q2akoRqFeqHwcwu_k1Dp0uZDfh-T",
+            "1ifX0BLSOjIC2Kkg2TVaVfo1TC-2otIdy",
+            "1P6akKAGJnXDnmvZruroG8RKN9Sv3iUEH"
         ],
         "archetipo": "Viola Draugr",
-        "data": "2026-12-15"
+        "data": "2026-12-17"
     }
 }
