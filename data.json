@@ -1134,7 +1134,7 @@
         "archetipo": "Verde Ping",
         "data": "2026-12-15"
     },
-    "rosso dome test": {
+    "ALIMENTARE LA FORGIA": {
         "color": "MARRONE",
         "vcm": "MARRONE",
         "urls": [
@@ -1200,6 +1200,7 @@
             "P3-04.jpg"
         ],
         "archetipo": "Rosso Aggro",
+        "autore": "Dome",
         "data": "2026-12-17"
     },
     "danni ad area splash rosso": {
