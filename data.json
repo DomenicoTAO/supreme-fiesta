@@ -3,6 +3,7 @@
         "color": "GIALLO",
         "vcm": "GIALLO",
         "urls": [
+            "https://drive.google.com/thumbnail?sz=w600&id=1xOtGgfhfHKQ2m7SJM3MrlMUdhKSCx_ij",
             "https://drive.google.com/thumbnail?sz=w600&id=1tqT47uUfUSEEVuxQhb-y_D_l-no-lxN7",
             "https://drive.google.com/thumbnail?sz=w600&id=1tqT47uUfUSEEVuxQhb-y_D_l-no-lxN7",
             "https://drive.google.com/thumbnail?sz=w600&id=17bAhtSilCdbjnS-kew0YwXlOX6ApghT6",
@@ -13,9 +14,9 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1G-VueNehJLt7JoTMEAi-jF-D4zbGC8q_",
             "https://drive.google.com/thumbnail?sz=w600&id=1G-VueNehJLt7JoTMEAi-jF-D4zbGC8q_",
             "https://drive.google.com/thumbnail?sz=w600&id=1uyeCswahYglxLvBWIKcoI5yKmkhIVEdn",
-            "https://drive.google.com/thumbnail?sz=w600&id=164EyZex_dGkuOneyViqmLPl0oEYMyEHd",
-            "https://drive.google.com/thumbnail?sz=w600&id=164EyZex_dGkuOneyViqmLPl0oEYMyEHd",
-            "https://drive.google.com/thumbnail?sz=w600&id=1OxteAGmMbDZVRmgNhd0-QiS7N8OVjpg9",
+            "https://drive.google.com/thumbnail?sz=w600&id=1FskBVrd4PCASKgKKKmkWvyQxi_ScHBft",
+            "https://drive.google.com/thumbnail?sz=w600&id=1FskBVrd4PCASKgKKKmkWvyQxi_ScHBft",
+            "https://drive.google.com/thumbnail?sz=w600&id=1_Jwqf0cnemqVmJIh4ikSEhEHACHHz2Sm",
             "https://drive.google.com/thumbnail?sz=w600&id=1YZSUl6Ld_v3lDxV2vRSp9C7jQD0BVjw0",
             "https://drive.google.com/thumbnail?sz=w600&id=1KJgVWDumfwJiTDchaWNRUUDc5lNOKgVo",
             "https://drive.google.com/thumbnail?sz=w600&id=1KJgVWDumfwJiTDchaWNRUUDc5lNOKgVo",
@@ -35,6 +36,7 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1owzbbO9Rsr6lMlHCuFglVMLmvmQtM6Su"
         ],
         "imgs": [
+            "1xOtGgfhfHKQ2m7SJM3MrlMUdhKSCx_ij",
             "ST1-01R.jpg",
             "ST1-01R.jpg",
             "1E8z8JnM0ebova2k5SpPY6Jeu1YpVZ9FC",
@@ -67,7 +69,7 @@
             "P1-08.jpg"
         ],
         "archetipo": "Giallo Odino",
-        "data": "2026-12-15"
+        "data": "2026-12-18"
     },
     "loki fabri": {
         "color": "VIOLA",
