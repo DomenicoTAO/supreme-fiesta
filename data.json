@@ -1655,21 +1655,5 @@
         "archetipo": "Verde Ping",
         "autore": "Dome",
         "data": "2026-12-17"
-    },
-    "test": {
-        "color": "MARRONE",
-        "vcm": "MARRONE",
-        "urls": [
-            "https://drive.google.com/thumbnail?sz=w600&id=18UGC24WQNeXrWj3aa2jI40jM76D1GU1j",
-            "https://drive.google.com/thumbnail?sz=w600&id=1-qENmFJatA6vLUSFNnvHWPnY_mY7sf0G",
-            "https://drive.google.com/thumbnail?sz=w600&id=1-qENmFJatA6vLUSFNnvHWPnY_mY7sf0G"
-        ],
-        "imgs": [
-            "ST4-08C.jpg",
-            "1-38L.jpg",
-            "1-38L.jpg"
-        ],
-        "autore": "Dome",
-        "data": "2026-12-18"
     }
 }
