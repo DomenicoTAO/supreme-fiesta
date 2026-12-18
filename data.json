@@ -491,6 +491,7 @@
         "color": "VERDE",
         "vcm": "VERDE",
         "urls": [
+            "https://drive.google.com/thumbnail?sz=w600&id=1w6v4psYy9AjEl7QTOwJ8jNRCwKe5IeDs",
             "https://drive.google.com/thumbnail?sz=w600&id=1pQI8CWvnQvIcIEjWorCCjyUqZfb-rjdE",
             "https://drive.google.com/thumbnail?sz=w600&id=1pQI8CWvnQvIcIEjWorCCjyUqZfb-rjdE",
             "https://drive.google.com/thumbnail?sz=w600&id=1RajGzabbXDdlg-IPz4pD8J8XrAEF-pOx",
@@ -513,9 +514,9 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1X4RFf3zGTAB0oI20ljDLhwQIFOfVvaEG",
             "https://drive.google.com/thumbnail?sz=w600&id=1X4RFf3zGTAB0oI20ljDLhwQIFOfVvaEG",
             "https://drive.google.com/thumbnail?sz=w600&id=1X4RFf3zGTAB0oI20ljDLhwQIFOfVvaEG",
-            "https://drive.google.com/thumbnail?sz=w600&id=1yiOEcRjJ2rWXbohT9nJ_l73cSKvGBbAw",
-            "https://drive.google.com/thumbnail?sz=w600&id=1yiOEcRjJ2rWXbohT9nJ_l73cSKvGBbAw",
-            "https://drive.google.com/thumbnail?sz=w600&id=1yiOEcRjJ2rWXbohT9nJ_l73cSKvGBbAw",
+            "https://drive.google.com/thumbnail?sz=w600&id=1p3xzeENm-NgKsDGyPRMcF_oxuXjnRn8D",
+            "https://drive.google.com/thumbnail?sz=w600&id=1p3xzeENm-NgKsDGyPRMcF_oxuXjnRn8D",
+            "https://drive.google.com/thumbnail?sz=w600&id=1p3xzeENm-NgKsDGyPRMcF_oxuXjnRn8D",
             "https://drive.google.com/thumbnail?sz=w600&id=1IPUZN1bNo8nSNbicX4f4Lga7CSzFaUNG",
             "https://drive.google.com/thumbnail?sz=w600&id=1IPUZN1bNo8nSNbicX4f4Lga7CSzFaUNG",
             "https://drive.google.com/thumbnail?sz=w600&id=1IPUZN1bNo8nSNbicX4f4Lga7CSzFaUNG",
@@ -523,6 +524,7 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM"
         ],
         "imgs": [
+            "1w6v4psYy9AjEl7QTOwJ8jNRCwKe5IeDs",
             "ST2-01C.jpg",
             "ST2-01C.jpg",
             "ST2-04R.jpg",
@@ -555,7 +557,7 @@
             "P1-05.jpg"
         ],
         "archetipo": "Verde Secchi",
-        "data": "2026-12-15"
+        "data": "2026-12-18"
     },
     "Dome Turbo Ragnar": {
         "color": "BLU",
