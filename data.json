@@ -1068,7 +1068,7 @@
         "archetipo": "Verde Secchi",
         "data": "2026-12-15"
     },
-    "dome ping": {
+    "PING CLASSICO": {
         "color": "VERDE",
         "vcm": "VERDE",
         "urls": [
@@ -1101,7 +1101,7 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM",
             "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM",
             "https://drive.google.com/thumbnail?sz=w600&id=1eOst0tg13Xg3fP307VZwLijI1OnVHylM",
-            "https://drive.google.com/thumbnail?sz=w600&id=1Hx_hVLSyyjx7c8NH0YbNKEOrocDHNy_n"
+            "https://drive.google.com/thumbnail?sz=w600&id=1Cv2U3y89_HGm4DtRVafcCiymQJc8jBVb"
         ],
         "imgs": [
             "ST2-02R.jpg",
@@ -1133,10 +1133,11 @@
             "P1-05.jpg",
             "P1-05.jpg",
             "P1-05.jpg",
-            "P1-06.jpg"
+            "P3-08.jpg"
         ],
         "archetipo": "Verde Ping",
-        "data": "2026-12-15"
+        "autore": "Dome",
+        "data": "2026-12-21"
     },
     "ROSSO AGGRO": {
         "color": "MARRONE",
