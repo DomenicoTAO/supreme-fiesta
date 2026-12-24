@@ -70,8 +70,16 @@ async def generate_pdf(request: PrintRequest):
         scaricate = dict(ex.map(scarica, list(dict.fromkeys(request.image_urls))))
 
     # Ogni immagine diventa un JPEG compresso (le PNG grandi facevano PDF enormi) e viene riusata per le copie
+    # Le immagini con trasparenza (PNG) restano PNG con il canale alfa, così nel PDF le zone trasparenti restano trasparenti
+    # (servono per la stampa su carta adesiva trasparente); prima diventavano nere
     def comprimi(dati):
-        im = PILImage.open(io.BytesIO(dati)).convert("RGB")
+        im = PILImage.open(io.BytesIO(dati))
+        if im.mode in ("RGBA", "LA", "PA") or (im.mode == "P" and "transparency" in im.info):
+            im = im.convert("RGBA"); im.thumbnail((750, 1050))
+            if im.getchannel("A").getextrema()[0] < 255:
+                out = io.BytesIO(); im.save(out, "PNG"); out.seek(0)
+                return ImageReader(out)
+        im = im.convert("RGB")
         im.thumbnail((750, 1050))
         out = io.BytesIO(); im.save(out, "JPEG", quality=88); out.seek(0)
         return ImageReader(out)
@@ -99,7 +107,7 @@ async def generate_pdf(request: PrintRequest):
             x = offset_x + (col * card_w)
             y = offset_y + (row * card_h)
 
-            c.drawImage(img, x, y, width=card_w, height=card_h)
+            c.drawImage(img, x, y, width=card_w, height=card_h, mask="auto")
         except Exception:
             continue
 
