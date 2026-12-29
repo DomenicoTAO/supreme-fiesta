@@ -1663,6 +1663,7 @@
         "color": "GIALLO",
         "vcm": "GIALLO",
         "urls": [
+            "https://drive.google.com/thumbnail?sz=w600&id=1xOtGgfhfHKQ2m7SJM3MrlMUdhKSCx_ij",
             "https://drive.google.com/thumbnail?sz=w600&id=1tqT47uUfUSEEVuxQhb-y_D_l-no-lxN7",
             "https://drive.google.com/thumbnail?sz=w600&id=1tqT47uUfUSEEVuxQhb-y_D_l-no-lxN7",
             "https://drive.google.com/thumbnail?sz=w600&id=1tqT47uUfUSEEVuxQhb-y_D_l-no-lxN7",
@@ -1695,6 +1696,7 @@
             "https://drive.google.com/thumbnail?sz=w600&id=1owzbbO9Rsr6lMlHCuFglVMLmvmQtM6Su"
         ],
         "imgs": [
+            "1xOtGgfhfHKQ2m7SJM3MrlMUdhKSCx_ij",
             "ST1-01R.jpg",
             "ST1-01R.jpg",
             "ST1-01R.jpg",
@@ -1726,7 +1728,8 @@
             "P1-08.jpg",
             "P1-08.jpg"
         ],
-        "data": "2026-12-18"
+        "archetipo": "Giallo Bifrost",
+        "data": "2026-12-29"
     },
     "marrone prova di forza": {
         "color": "MARRONE",
