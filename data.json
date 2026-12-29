@@ -141,7 +141,7 @@
     },
     "fabri blu palta": {
         "color": "BLU",
-        "vcm": "MIDGARD",
+        "vcm": "BLU",
         "urls": [
             "https://drive.google.com/thumbnail?sz=w600&id=1N3MpehdqurjMmDmbvgYg_HsNl2QE9d00",
             "https://drive.google.com/thumbnail?sz=w600&id=1N3MpehdqurjMmDmbvgYg_HsNl2QE9d00",
@@ -205,7 +205,9 @@
             "1-29C.jpg",
             "1-30R.jpg",
             "1-30R.jpg"
-        ]
+        ],
+        "archetipo": "Blu Ragnar-Sigurd",
+        "data": "2026-12-29"
     },
     "marco thokk ratatoxic": {
         "color": "VIOLA",
